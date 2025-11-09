@@ -1,0 +1,118 @@
+<html>
+<head>
+<style>
+*{
+padding:0px;
+margin:0px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: sans-serif;
+}
+
+div {
+  display: flex;
+  justify-content: space-between;
+}
+
+form {
+  border: 1px solid ;
+  border-radius: 15px;
+  background-color:grey;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+  margin:10px;
+  border-bottom: 1px solid #ccc;
+  background-color:#99a883;
+}
+
+button {
+  width: 25%;
+  padding: 20px;
+  font-size: 16px;
+  margin:10px;
+  border-radius:15px;
+  background-color: black;
+  color:white;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #e0e0e0;
+}
+
+
+</style>
+<script>
+calc=""
+function append(x){
+	calc=calc+x
+	f1.t1.value=calc
+}
+
+function Clear(){
+	calc=""
+	f1.t1.value=calc
+}
+
+function Eval(){
+	f1.t1.value=eval(f1.t1.value)
+	calc=f1.t1.value
+
+}
+
+</script>
+</head>
+
+<body>
+<form name="f1">
+<div >
+<input type="text" name="t1"/>
+</div>
+
+<div>
+<button type="button" onclick="append('9')">9</button>
+<button type="button" onclick="append('8')">8</button>
+<button type="button" onclick="append('7')">7</button>
+<button type="button" onclick="append('+')">+</button>
+</div>
+
+<div>
+<button type="button" onclick="append('6')">6</button>
+<button type="button" onclick="append('5')">5</button>
+<button type="button" onclick="append('4')">4</button>
+<button type="button" onclick="append('-')">-</button>
+</div>
+
+<div>
+<button type="button" onclick="append('3')">3</button>
+<button type="button" onclick="append('2')">2</button>
+<button type="button" onclick="append('1')">1</button>
+<button type="button" onclick="append('*')">*</button>
+</div>
+
+
+<div>
+<button type="button" onclick="append('/')">/</button>
+<button type="button" onclick="append('0')">0</button>
+<button type="button" onclick="Clear()" style=" background-color: red;">C</button>
+<button type="button" onclick="Eval()">=</button>
+</div>
+
+
+
+
+
+</form>
+
+</body>
+</html>
